@@ -14,7 +14,7 @@ Este documento contiene la información necesaria para el correcto uso de la pla
 3. Acceso a la plataforma
 4. Vista general del panel principal
 5. Módulos funcionales
-    5.1 [Minuta]
+    5.1 Minuta
     5.2 Residentes
     5.3 Visitantes
     5.4 Correspondencia
