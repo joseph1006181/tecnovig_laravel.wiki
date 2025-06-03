@@ -12,7 +12,7 @@ Este documento contiene la información necesaria para el correcto uso de la pla
 
 ## 📑 Índice
 
-1. [Introducción](#introducción)  
+1. [Introducción](introducción)  
 2. [Requisitos del sistema](#requisitos-del-sistema)  
 3. [Acceso a la plataforma](#acceso-a-la-plataforma)  
 4. [Vista general del panel principal](#vista-general-del-panel-principal)  
